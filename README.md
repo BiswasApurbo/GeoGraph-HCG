@@ -1,6 +1,6 @@
 # GeoGraph-HCG
 
-Code and results for the paper **"Graph Structure Adds Little Beyond Actor Activity: A Leakage-Free Benchmark of Heterogeneous Graph Models for Predicting War Participation in Correlates of War Data"** (under review).
+Code and results for the paper **"Predicting War Participation from Correlates of War Data: A Leakage-Free Benchmark of Heterogeneous Graph Models"** (under review).
 
 The study asks whether relational structure helps predict which actors took part in a war. It builds a heterogeneous graph from the Correlates of War (COW) inter-state, intra-state and extra-state war data, with two node types (539 actors, 592 wars) and three relations (1,468 participation, 736 rivalry, 32 recurrence). It then compares 14 models on actor–war link prediction under a leakage-free protocol. The models range from popularity heuristics to six graph neural networks and a relation-aware reference model, **HCG**: a type-specific input projection, a two-layer R-GCN over five directed relation types, and an MLP decoder.
 
@@ -115,8 +115,8 @@ Python 3.13, PyTorch 2.11, PyTorch Geometric 2.8.1, XGBoost 3.4.1, scikit-learn,
 ## Citation
 
 ```bibtex
-@article{biswas2026graphstructure,
-  title  = {Graph Structure Adds Little Beyond Actor Activity: A Leakage-Free Benchmark of Heterogeneous Graph Models for Predicting War Participation in Correlates of War Data},
+@article{biswas2026warparticipation,
+  title  = {Predicting War Participation from Correlates of War Data: A Leakage-Free Benchmark of Heterogeneous Graph Models},
   author = {Biswas, Apurbo and Momo, Morzia and Mim, Miyoko Mahzabin and Tonmoy, Tanvir Hasan and Gomes, Dipta Justin},
   year   = {2026},
   note   = {Under review}
